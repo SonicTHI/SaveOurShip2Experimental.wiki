@@ -2,17 +2,21 @@
 
 **Required tools:** [SOS2CK](https://github.com/SonicTHI/SaveOurShip2CreationKit)
 
-* Use the CK to either make a new ship from scratch or import an existing ship.
-* No pawns, pawn spawners, random turrets or minified things are allowed. All buildings must be buildable. If you plan on distributing the mod keep in mind that if you use things from other mods (or DLC) you will either need to list them as a requirement or the blueprints will not contain those items.
-* Export the ship.
-* Open _%LOCALAPPDATA%Low\Ludeon Studios\RimWorld by Ludeon Studios\ExportedShips_
-* Edit your shipdef file. The tag neverRandom must be set to true "<neverRandom>true</neverRandom>".
-* Move the file to your mod, activate it in RW and load it with the CK.
-* Use the export blueprint tool.
-* Copy blueprintTemp.xml from _%LOCALAPPDATA%Low\Ludeon Studios\RimWorld by Ludeon Studios\ExportedShips_ to your mod and rename it.
-* Edit the file, replace the [] areas in label, description with
-* Change the defName and _\<ThingDef>_ to _\<ThingDef ParentName="ShipBlueprintBase">_.
-* Once saved and after a game restart your blueprint will randomly appear in weapon trader inventory.
-* To test it use the RW dev tools (fourth icon, spawn thing, defName).
-* Disable the CK once done.
-* Enjoy.
+1. Use the CK to either make a new ship from scratch or import an existing ship.
+2. No pawns, pawn spawners, random turrets or minified things are allowed. All buildings must be buildable. If you plan on distributing the mod keep in mind that if you use things from other mods (or DLC) you will either need to list them as a requirement or the blueprints will not contain those items.
+3. Export the ship.
+4. Open _%LOCALAPPDATA%Low\Ludeon Studios\RimWorld by Ludeon Studios\ExportedShips_
+5. Edit your shipdef file. Rename the defName to something unique. The tag neverRandom must be set to true "<neverRandom>true</neverRandom>". All other tags should be removed.
+6. Move the file to your mod, activate it in RW and import it with the CK.
+7. Use the export blueprint tool.
+8. Copy blueprintTemp.xml from _%LOCALAPPDATA%Low\Ludeon Studios\RimWorld by Ludeon Studios\ExportedShips_ to your mod and rename it.
+9. Edit the file, replace the [ ] areas in label, description with
+10. Change the defName and _\<ThingDef>_ to _\<ThingDef ParentName="ShipBlueprintBase">_.
+11. Once saved and after a game restart your blueprint will randomly appear in weapon trader inventory.
+12. To test it use the RW dev tools (fourth icon, spawn thing, defName).
+13. Disable the CK once done.
+14. Enjoy.
+
+If you want to edit your ship in the blueprint repeat the entire process.
+
+You can check out existing **blueprint ships** in _SaveOurShip2Experimental\1.4\Defs\Misc\ShipDefs\Blueprints_ and **blueprints** in _SaveOurShip2Experimental\1.4\Defs\ThingDefs_Buildings\Buildings_Ship.xml_
