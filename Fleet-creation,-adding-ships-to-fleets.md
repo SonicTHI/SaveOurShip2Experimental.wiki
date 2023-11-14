@@ -8,7 +8,7 @@
 ```
 <SpaceNavyDef ParentName="SpaceNavy">
 	<defName>{your navy defname}</defName>
-	<label>Pirates</label>
+	<label>{your navy ingame name}</label>
 	<factionDefs>
 		<li>{faction that will use this navy}</li>
 	</factionDefs>
