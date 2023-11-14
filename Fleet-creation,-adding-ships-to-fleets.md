@@ -2,22 +2,22 @@
 
 **Required tools (Optional):** [SOS2CK](https://github.com/SonicTHI/SaveOurShip2CreationKit)
 
-1. (Optional) Use the CK to either make a new ship from scratch or use an existing ship.
+1. (Optional) Use the CK to either make new ships from scratch or use existing ships.
 2. Either create a new fleet def _(3)_ or make a patch for an existing one _(4)_.
-3. Navy template (more navy examples in: _SaveOurShip2Experimental\1.4\Defs\Misc\SpaceNavyDefs.xml_):
+3. Navy template, replace { } and add shipdefs (more navy examples in: _SaveOurShip2Experimental\1.4\Defs\Misc\SpaceNavyDefs.xml_):
 ```
 <SpaceNavyDef ParentName="SpaceNavy">
-	<defName>[your navy defname]</defName>
+	<defName>{your navy defname}</defName>
 	<label>Pirates</label>
 	<factionDefs>
-		<li>[faction that will use this navy]</li>
+		<li>{faction that will use this navy}</li>
 	</factionDefs>
-	<bountyHunts>[true/false - will this navy ambush the player if they have a bounty]</bountyHunts>
-        <crewDef>[PawnKindDef that overrides blue crew - optional]</crewDef>
-        <marineDef>[PawnKindDef that overrides yellow crew - optional]</marineDef>
-        <marineHeavyDef>[PawnKindDef that overrides red crew - optional]</marineHeavyDef>
-	<colorPrimary>[color in RW acceptable formats - optional, example RGBA(0.196, 0.196, 0.196, 1.000)]</colorPrimary>
-	<colorSecondary>[as above]</colorSecondary>
+	<bountyHunts>{true/false - will this navy ambush the player if they have a bounty}</bountyHunts>
+        <crewDef>{PawnKindDef that overrides blue crew - optional}</crewDef>
+        <marineDef>{PawnKindDef that overrides yellow crew - optional}</marineDef>
+        <marineHeavyDef>{PawnKindDef that overrides red crew - optional}</marineHeavyDef>
+	<colorPrimary>{main hull color - optional, example RGBA(0.196, 0.196, 0.196, 1.000)}</colorPrimary>
+	<colorSecondary>{corner color - optional, example RGBA(0.196, 0.196, 0.196, 1.000)}</colorSecondary>
 	<enemyShipDefs>
 		<li>shipdef1</li>
 		<li>shipdef2</li>
@@ -25,12 +25,12 @@
 	</enemyShipDefs>
 </SpaceNavyDef>
 ```
-4. Navy patch template (more patch examples in: _SaveOurShip2Experimental\1.4\Patches\patch_dlc.xml_):
+4. Navy patch template, replace { } and add shipdefs (more patch examples in: _SaveOurShip2Experimental\1.4\Patches\patch_dlc.xml_):
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/SpaceNavyDef[defName="spacenavydef_that_you_want_to_add_to"]/enemyShipDefs</xpath>
+		<xpath>Defs/SpaceNavyDef[defName="{spacenavydef_that_you_want_to_add_to}"]/enemyShipDefs</xpath>
 		<value>
 			<li>shipdef1</li>
 			<li>shipdef2</li>
