@@ -4,7 +4,7 @@
 
 1. (Optional) Use the CK to either make new ships from scratch or use existing ships.
 2. Either create a new fleet def _(3)_ or make a patch for an existing one _(4)_.
-3. Navy template, replace { } and add shipdefs (more navy examples in: _SaveOurShip2Experimental\1.4\Defs\Misc\SpaceNavyDefs.xml_):
+3. Navy template, replace { } and add shipdefs ([navy examples](https://github.com/SonicTHI/SaveOurShip2Experimental/blob/main/1.4/Defs/Misc/SpaceNavyDefs.xml)):
 ```
 <SpaceNavyDef ParentName="SpaceNavy">
 	<defName>{your navy defname}</defName>
@@ -25,7 +25,7 @@
 	</enemyShipDefs>
 </SpaceNavyDef>
 ```
-4. Navy patch template, replace { } and add shipdefs (more patch examples in: _SaveOurShip2Experimental\1.4\Patches\patch_dlc.xml_):
+4. Navy patch template, replace { } and add shipdefs ([patch examples](https://github.com/SonicTHI/SaveOurShip2Experimental/blob/main/1.4/Patches/patch_dlc.xml)):
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
