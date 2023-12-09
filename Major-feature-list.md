@@ -35,3 +35,5 @@
 * **Extendability:** while not perfect it is now easier to mod in new types of ship buildings or adding EVA functionality to other mods. A navy system has also been added so modders can add factions with their own pawns, ships and colors.
 
 * **Creation kit:** now includes new tools for fleet and blueprint creation as well as improvements to existing ones.
+
+* **For more details read the [SOS2EXP dev sheet](https://docs.google.com/spreadsheets/d/1XSeMCsOtBsbAOLYFbgYUpxyV4ot8L2pSeWMTwzAUCiM/edit#gid=0)** It also includes other info that you might find useful.
