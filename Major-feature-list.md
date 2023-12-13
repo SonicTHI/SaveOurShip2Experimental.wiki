@@ -10,7 +10,7 @@
 
 * **Redone heat system:** simplified, with less cheese and far better performance. Radiators have been removed while heatsinks now vent heat through the roof even when shielded. Coolant tanks have been added that offer a much larger heat capacity but without the ability to vent it to space. A new *vent coolant* function is also available from the bridge that sacrifices your maximum capacity for a quick removal of heat.
 
-* **New ending and planet travel system:** completing the Royalty ending now grants you an imperial destroyer instead of ending the game. Traveling to another planet now ends the game but saves your ship and everything on it to a file that can be loaded by editing a *Load ship* staring scenario and selecting your saved ship. Revisiting old planets is no longer possible. The ship start scenario has also been updated with similar code to ensure better compatibility and easier maintenance/updates in the future.
+* **New ending and planet travel system:** completing the Royalty ending now grants you an imperial destroyer instead of ending the game (note: SOS2 must be added before receiving the quest). Traveling to another planet now ends the game but saves your ship and everything on it to a file that can be loaded by editing a *Load ship* staring scenario and selecting your saved ship. Revisiting old planets is no longer possible. The ship start scenario has also been updated with similar code to ensure better compatibility and easier maintenance/updates in the future.
 
 * **Hologram rework:** Biotech's new gene system and other changes caused too many issues with holograms so they have been reworked into formgel swarm like beings.
 
