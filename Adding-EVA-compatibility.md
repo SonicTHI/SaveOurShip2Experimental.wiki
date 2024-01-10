@@ -1,5 +1,3 @@
-## XML examples
-
 ### Apparels:
 ```xml
 <ThingDef>
