@@ -1,3 +1,7 @@
+Generally 0.75 `DecompressionResistance` is added to armors and 0.25 and to helmets which also have `HypoxiaResistance` set to 1 for immunity.
+
+Full space suits and jetpack capable armors have a `VacuumSpeedMultiplier` of 4.
+
 ### Apparels:
 ```xml
 <ThingDef>
