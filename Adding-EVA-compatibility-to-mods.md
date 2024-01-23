@@ -7,12 +7,12 @@ Full space suits and jetpack capable armors have a `VacuumSpeedMultiplier` of 4.
 <ThingDef>
   <!-- Rest of the xml -->
   <equippedStatOffsets>
-    <HypoxiaResistance>0.5</HypoxiaResistance> <!-- 1 for immunity  -->
-    <DecompressionResistance>0.25</DecompressionResistance> <!-- 1 for immunity  -->
-    <VacuumSpeedMultiplier>2</VacuumSpeedMultiplier> <!-- 4 for same move speed as on land-->
+    <HypoxiaResistance MayRequire="kentington.saveourship2">0.5</HypoxiaResistance> <!-- 1 for immunity  -->
+    <DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance> <!-- 1 for immunity  -->
+    <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">2</VacuumSpeedMultiplier> <!-- 4 for same move speed as on land-->
   </equippedStatOffsets>
   <comps>
-    <li>
+    <li MayRequire="kentington.saveourship2">
       <compClass>SaveOurShip2.Comp_EVA</compClass> <!-- Display "EVA Capable" in apparel description -->
     </li>
   </comps>
@@ -24,20 +24,20 @@ Full space suits and jetpack capable armors have a `VacuumSpeedMultiplier` of 4.
 <ThingDef>
   <!-- Rest of the xml -->
   <statBases>
-    <HypoxiaResistance>0.75</HypoxiaResistance> <!-- 1 for immunity  -->
-    <DecompressionResistance>0.9</DecompressionResistance> <!-- 1 for immunity  -->
-    <VacuumSpeedMultiplier>5</VacuumSpeedMultiplier> <!-- 4 for same move speed as on land-->
+    <HypoxiaResistance MayRequire="kentington.saveourship2">0.75</HypoxiaResistance> <!-- 1 for immunity  -->
+    <DecompressionResistance MayRequire="kentington.saveourship2">0.9</DecompressionResistance> <!-- 1 for immunity  -->
+    <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">5</VacuumSpeedMultiplier> <!-- 4 for same move speed as on land-->
   </statBases>
 </ThingDef>
 ```
 
-### Buildings:
+### Buildings (that contain pawns):
 ```xml
 <ThingDef>
   <!-- Rest of the xml -->
   <statBases>
-    <HypoxiaResistanceOffset>0.5</HypoxiaResistanceOffset> <!-- 1 for immunity  -->
-    <DecompressionResistanceOffset>0.6</DecompressionResistanceOffset> <!-- 1 for immunity  -->
+    <HypoxiaResistanceOffset MayRequire="kentington.saveourship2">0.5</HypoxiaResistanceOffset> <!-- 1 for immunity  -->
+    <DecompressionResistanceOffset MayRequire="kentington.saveourship2">0.6</DecompressionResistanceOffset> <!-- 1 for immunity  -->
   </statBases>
 </ThingDef>
 ```
