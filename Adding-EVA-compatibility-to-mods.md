@@ -1,19 +1,18 @@
 Generally 0.75 `DecompressionResistance` is added to armors and 0.25 and to helmets which also have `HypoxiaResistance` set to 1 for immunity.
-
-Full space suits and jetpack capable armors have a `VacuumSpeedMultiplier` of 4.
-
+Full space suits and jetpack capable armors have a `VacuumSpeedMultiplier` of 4 giving them the same move speed as on land.
+The comp will display "EVA Capable" in apparel description.
 ### Apparels:
 ```xml
 <ThingDef>
   <!-- Rest of the xml -->
   <equippedStatOffsets>
-    <HypoxiaResistance MayRequire="kentington.saveourship2">0.5</HypoxiaResistance> <!-- 1 for immunity  -->
-    <DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance> <!-- 1 for immunity  -->
-    <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">2</VacuumSpeedMultiplier> <!-- 4 for same move speed as on land-->
+    <HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+    <DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+    <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
   </equippedStatOffsets>
   <comps>
     <li MayRequire="kentington.saveourship2">
-      <compClass>SaveOurShip2.Comp_EVA</compClass> <!-- Display "EVA Capable" in apparel description -->
+      <compClass>SaveOurShip2.Comp_EVA</compClass>
     </li>
   </comps>
 </ThingDef>
@@ -24,9 +23,9 @@ Full space suits and jetpack capable armors have a `VacuumSpeedMultiplier` of 4.
 <ThingDef>
   <!-- Rest of the xml -->
   <statBases>
-    <HypoxiaResistance MayRequire="kentington.saveourship2">0.75</HypoxiaResistance> <!-- 1 for immunity  -->
-    <DecompressionResistance MayRequire="kentington.saveourship2">0.9</DecompressionResistance> <!-- 1 for immunity  -->
-    <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">5</VacuumSpeedMultiplier> <!-- 4 for same move speed as on land-->
+    <HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+    <DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+    <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
   </statBases>
 </ThingDef>
 ```
@@ -36,8 +35,8 @@ Full space suits and jetpack capable armors have a `VacuumSpeedMultiplier` of 4.
 <ThingDef>
   <!-- Rest of the xml -->
   <statBases>
-    <HypoxiaResistanceOffset MayRequire="kentington.saveourship2">0.5</HypoxiaResistanceOffset> <!-- 1 for immunity  -->
-    <DecompressionResistanceOffset MayRequire="kentington.saveourship2">0.6</DecompressionResistanceOffset> <!-- 1 for immunity  -->
+    <HypoxiaResistanceOffset MayRequire="kentington.saveourship2">1</HypoxiaResistanceOffset>
+    <DecompressionResistanceOffset MayRequire="kentington.saveourship2">1</DecompressionResistanceOffset>
   </statBases>
 </ThingDef>
 ```
