@@ -24,7 +24,7 @@ The comp will display "EVA Capable" in apparel description.
   <!-- Rest of the xml -->
   <statBases>
     <HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
-    <DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+    <DecompressionResistance MayRequire="kentington.saveourship2">1</DecompressionResistance>
     <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
   </statBases>
 </ThingDef>
