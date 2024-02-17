@@ -1,3 +1,5 @@
+Ship blueprints allow players to build ships without any prior ship building knowledge.
+
 **Required knowledge:** SOS2 ship building, [basic RW mod creation](https://rimworldwiki.com/wiki/RimWorld_1.3:_XML_Mod_Creation)
 
 **Required tools:** [SOS2CK](https://github.com/SonicTHI/SaveOurShip2CreationKit)
