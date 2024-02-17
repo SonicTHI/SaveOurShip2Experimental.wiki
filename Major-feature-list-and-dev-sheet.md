@@ -1,3 +1,7 @@
+**This is a list of major changes from the Steam version for RW 1.3:**
+
+More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs.google.com/spreadsheets/d/1XSeMCsOtBsbAOLYFbgYUpxyV4ot8L2pSeWMTwzAUCiM/edit#gid=0).
+
 * **Continue playing or start fresh:** the 1.4 release is backwards compatible but your ship might require some maintenance such as replacing large bridges with consoles, adding coolant tanks for more capacity or making more room for a larger crew. If however you plan to start on a ship you can pick from a varied selection of rebuilt options by customizing your starting scenario. Making a save before switching to this version out of combat is highly recommended. If however you want to be extra safe, land your ship on the planet and make sure no space maps are open.
 
 * **[Rebuilt ship roster](https://imgur.com/a/YXXBs9p):** every ship in the mod has been redesigned and built from the ground up utilizing new systems and mechanics making for a more interesting and varied experience. New ships have also been added. Many thanks to the ship wrights that helped with this: HG, Oninnaise, UrbanMonkey, VVither_Skeleton, Rage Nova.
@@ -32,8 +36,6 @@
 
 * **Tons of other minor adjustments, balance changes and bugfixes.**
 
-* **Extendability:** while not perfect it is now easier to mod in new types of ship buildings or adding EVA functionality to other mods. A navy system has also been added so modders can add factions with their own pawns, ships and colors.
+* **Extendability:** it is now easier to mod in new types of ship buildings or add EVA functionality to other mods. A navy system has also been added so modders can add factions with their own pawns, ships and colors.
 
 * **Creation kit:** now includes new tools for fleet and blueprint creation as well as improvements to existing ones.
-
-* **For more details read the [SOS2EXP dev sheet](https://docs.google.com/spreadsheets/d/1XSeMCsOtBsbAOLYFbgYUpxyV4ot8L2pSeWMTwzAUCiM/edit#gid=0)** It also includes other info that you might find useful.
