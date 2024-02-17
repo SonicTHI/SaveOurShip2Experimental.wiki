@@ -1,3 +1,5 @@
+### The navy system allows modders to add factions with their own pawns, ships and colors to SOS2.
+
 **Required knowledge:** SOS2 ship building (if you want to modify or create custom ships), [basic RW mod creation](https://rimworldwiki.com/wiki/RimWorld_1.3:_XML_Mod_Creation)
 
 **Required tools (Optional):** [SOS2CK](https://github.com/SonicTHI/SaveOurShip2CreationKit)
