@@ -1,7 +1,9 @@
+EVA compatibility allows other mods to make their armor, apparel, races, etc. survivable in space.
+
 Generally 0.75 `DecompressionResistance` is added to armors and 0.25 and to helmets which also have `HypoxiaResistance` set to 1 for immunity.
 Full space suits and jetpack capable armors have a `VacuumSpeedMultiplier` of 4 giving them the same move speed as on land.
 The comp will display "EVA Capable" in apparel description.
-### Apparels:
+**Apparels:**
 ```xml
 <ThingDef>
   <!-- Rest of the xml -->
@@ -18,7 +20,7 @@ The comp will display "EVA Capable" in apparel description.
 </ThingDef>
 ```
 
-### Pawns:
+**Pawns:**
 ```xml
 <ThingDef>
   <!-- Rest of the xml -->
@@ -30,7 +32,7 @@ The comp will display "EVA Capable" in apparel description.
 </ThingDef>
 ```
 
-### Buildings (that contain pawns):
+**Buildings (that contain pawns):**
 ```xml
 <ThingDef>
   <!-- Rest of the xml -->
