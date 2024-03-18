@@ -1,4 +1,4 @@
-**This is a list of major changes from the Steam version for RW 1.3:**
+**This is a list of major changes from the Steam version of SOS2 for RW 1.3:**
 
 More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs.google.com/spreadsheets/d/1XSeMCsOtBsbAOLYFbgYUpxyV4ot8L2pSeWMTwzAUCiM/edit#gid=0).
 
@@ -14,7 +14,9 @@ More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs
 
 * **Redone heat system:** simplified, with less cheese and far better performance. Radiators have been removed while heatsinks now vent heat through the roof even when shielded. Coolant tanks have been added that offer a much larger heat capacity but without the ability to vent it to space. A new *vent coolant* function is also available from the bridge that sacrifices your maximum capacity for a quick removal of heat.
 
-* **New ending and planet travel system:** completing the Royalty ending now grants you an imperial destroyer instead of ending the game (note: SOS2 must be added before receiving the quest). Traveling to another planet now ends the game but saves your ship and everything on it to a file that can be loaded by editing a *Load ship* staring scenario and selecting your saved ship. Revisiting old planets is no longer possible. The ship start scenario has also been updated with similar code to ensure better compatibility and easier maintenance/updates in the future.
+* **New ending and planet travel system:** completing the Royalty ending now grants you an imperial destroyer instead of ending the game. Traveling to another planet now ends the game but saves your ship and everything on it to a file that can be loaded by editing a *Load ship* staring scenario and selecting your saved ship. Revisiting old planets is no longer possible. The ship start scenario has also been updated with similar code to ensure better compatibility and easier maintenance/updates in the future.
+
+* **New orbit system:** Ships now take time to travel from/to orbit and can crash if lacking fuel for a proper landing.
 
 * **Hologram rework:** Biotech's new gene system and other changes caused too many issues with holograms so they have been reworked into formgel swarm like beings.
 
@@ -22,9 +24,9 @@ More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs
 
 * **Random wreck system:** generates wrecks from ships in the database for you to explore and loot. Other factions and ships might attempt to do the same.
 
-* **Reworked salvage system:** gone are the days of pushing a button and getting a shipload of resources. Use salvage bays to drag defeated ships to your map where you can move and rotate them, split them apart and/or graft parts onto your existing ship. You can also repair or deconstruct them for resources or simply let them burn up in atmosphere. A larger crew or taking advantage of other mods or new mechs in Biotech will come in handy.
+* **Reworked salvage system:** gone are the days of pushing a button and getting a shipload of resources. Use salvage bays to drag defeated ships to your map where you can move and rotate them, split them apart and/or graft parts onto your existing ship. You can also repair or deconstruct them for resources or simply let them burn up in atmosphere. A larger crew or taking advantage of other mods/DLC will come in handy. A new glittertech salvage bay has been added that can scoop up resources from wrecks.
 
-* **Bridge system overhaul:** old large bridges have become obsolete with two new consoles taking on and expanding the functionality. Some functions like scanning have been moved to advanced sensors or the new science console while the tactical variant lets you select various weapons types across your ship provided they are connected to it by the ships heat network.
+* **Bridge system overhaul:** old large bridges have become obsolete with two new consoles taking on and expanding the functionality. Some functions like scanning have been moved to advanced sensors or the new science console while the tactical variant lets you select various weapon types across your ship provided they are connected to it by the ships heat network.
 
 * **Docking ports:** allow you to temporarily connect ships by using extenders with breathable air, power, heat and chemfuel pipes (if using Rimefeller) up to 3 tiles away and can also connect to each other.
 
