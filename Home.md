@@ -4,4 +4,6 @@
 
 **While this version is officially endorsed, it is not maintained by RHX media and you use it at your own risk.** The original creators occasionally still contribute to this project but neither they or anyone else (**except yourself**) is responsible for your pawns, saves, PC, etc.
 
+**THE 1.5 VERSION IS STILL IN BETA AND ITS FORWARD COMPATIBILITY IS NOT GUARANTEED!**
+
 **Here you will find all the information about the mod, simply navigate the list on the side ->**
