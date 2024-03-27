@@ -7,7 +7,7 @@
 **Reporting an issue:**
 * If possible try replicating the bug with only SOS2 and [*Harmony*](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) enabled.
 * Make sure that your log is clear of any other red errors from other mods and you are not using mods listed as incompatible with SOS2EXP!
-* Provide a **PLAYER.LOG** file with your report! (*Enable development mode in options, open the log (tilde or top left icon) -> Files -> Open Save Folder -> Player.log* or paste this into explorer: %LOCALAPPDATA%Low\Ludeon Studios\RimWorld by Ludeon Studios\)
+* Provide a **PLAYER.LOG** file with your report! (*Enable development mode in options, open the log (tilde or top left icon) -> Files -> Open Save Folder -> Player.log* or paste this into explorer: `%LOCALAPPDATA%Low\Ludeon Studios\RimWorld by Ludeon Studios\`)
 * Provide a good description. Not only on what went wrong but on what you were doing.
 * Screenshots of the bug are almost always helpful.
 
