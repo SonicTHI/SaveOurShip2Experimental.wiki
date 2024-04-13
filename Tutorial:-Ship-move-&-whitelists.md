@@ -1,6 +1,6 @@
 **When a ship is moving a flag is set that you can use this to prevent despawn or spawn effects from triggering:**
 
-`ShipInteriorMod2.AirlockBugFlag` 
+`ShipInteriorMod2.MoveShipFlag` 
 
 **SOS2 has whitelists in ShipInteriorMod2 that can be added to for:**
 
@@ -12,7 +12,7 @@ With harmony you can easily access these like this:
 ```c#
 if (ModLister.HasActiveModWithName("Save Our Ship 2"))
 {
-  bool airlockBugFlag = Traverse.Create(typeof(ShipInteriorMod2)).Field("AirlockBugFlag").GetValue<bool>();
+  bool airlockBugFlag = Traverse.Create(typeof(ShipInteriorMod2)).Field("MoveShipFlag").GetValue<bool>();
   string[] allowedQuests = Traverse.Create(typeof(ShipInteriorMod2)).Field("allowedQuests").GetValue<string[]>();
   string[] allowedToObserve= Traverse.Create(typeof(ShipInteriorMod2)).Field("allowedToObserve").GetValue<string[]>();
 }
