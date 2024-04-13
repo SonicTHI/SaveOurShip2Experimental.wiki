@@ -12,19 +12,20 @@
 	<defName>{your navy defname}</defName>
 	<label>{your navy ingame name}</label>
 	<factionDefs>
-		<li>{faction that will use this navy}</li>
+		<li>{faction that will use this navy, example: Pirate}</li>
 	</factionDefs>
 	<bountyHunts>{true/false - will this navy ambush the player if they have a bounty}</bountyHunts>
         <crewDef>{PawnKindDef that overrides blue crew - optional}</crewDef>
         <marineDef>{PawnKindDef that overrides yellow crew - optional}</marineDef>
         <marineHeavyDef>{PawnKindDef that overrides red crew - optional}</marineHeavyDef>
-	<colorPrimary>{main hull color - optional, example RGBA(0.196, 0.196, 0.196, 1.000)}</colorPrimary>
-	<colorSecondary>{corner color - optional, example RGBA(0.196, 0.196, 0.196, 1.000)}</colorSecondary>
-	<enemyShipDefs>
+	<colorPrimary>{main hull colordef - optional, example: Structure_Black}</colorPrimary>
+	<colorSecondary>{corner colordef - optional, example: Structure_Red}</colorSecondary>
+	<colorLighting>{lighting color in hex - optional, example: #ff0000}</colorLighting>
+	<spaceShipDefs>
 		<li>shipdef1</li>
 		<li>shipdef2</li>
 		<li>shipdef...</li>
-	</enemyShipDefs>
+	</spaceShipDefs>
 </SpaceNavyDef>
 ```
 4. Navy patch template, replace { } and add shipdefs ([patch examples](https://github.com/SonicTHI/SaveOurShip2Experimental/blob/main/1.4/Patches/patch_dlc.xml)):
