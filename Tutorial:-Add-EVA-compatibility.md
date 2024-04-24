@@ -15,7 +15,7 @@ The comp will display "EVA Capable" in apparel description.
   </equippedStatOffsets>
   <comps>
     <li MayRequire="kentington.saveourship2">
-      <compClass>SaveOurShip2.Comp_EVA</compClass>
+      <compClass>SaveOurShip2.CompEVA</compClass>
     </li>
   </comps>
 </ThingDef>
