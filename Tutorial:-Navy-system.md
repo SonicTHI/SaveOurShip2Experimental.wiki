@@ -8,7 +8,7 @@
 2. Either create a new fleet def _(3)_ or make a patch for an existing one _(4)_.
 3. Navy template, replace { } and add shipdefs ([navy examples](https://github.com/SonicTHI/SaveOurShip2Experimental/blob/main/1.4/Defs/Misc/SpaceNavyDefs.xml)):
 ```
-<SpaceNavyDef ParentName="SpaceNavy">
+<NavyDef ParentName="SpaceNavy">
 	<defName>{your navy defname}</defName>
 	<label>{your navy ingame name}</label>
 	<factionDefs>
@@ -26,14 +26,14 @@
 		<li>shipdef2</li>
 		<li>shipdef...</li>
 	</spaceShipDefs>
-</SpaceNavyDef>
+</NavyDef>
 ```
 4. Navy patch template, replace { } and add shipdefs ([patch examples](https://github.com/SonicTHI/SaveOurShip2Experimental/blob/main/1.4/Patches/patch_dlc.xml)):
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/SpaceNavyDef[defName="{spacenavydef_that_you_want_to_add_to}"]/enemyShipDefs</xpath>
+		<xpath>Defs/NavyDef[defName="{navydef_that_you_want_to_add_to}"]/spaceShipDefs</xpath>
 		<value>
 			<li>shipdef1</li>
 			<li>shipdef2</li>
