@@ -8,7 +8,7 @@ More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs
 
 * **Ship blueprints:** sold by weapon merchants. These items allow you to build entire ships and are fully reusable and customizable. You will still need the required technologies and resources to do so (these are listed on each blueprint).
 
-* **Ground defense:** all small ship weapons are now capable of firing on enemy combatants while your ship is landed. Decimate hordes of enemies with the push of a button so long as they are not already too close or your weapons on cooldown.
+* **Ground defense:** all small ship weapons are now capable of firing on enemy combatants while your ship is landed. Decimate hordes of enemies with the push of a button so long as they are not already too close or your weapons on cooldown. Ship shields will now also block ground projectiles.
 
 * **New boarding system and defense (this can be disabled in options):** shuttles can only reach enemy ships once most of their engines have been disabled. Pods however can be launched at any time and will land in the outer rooms. Once aboard enemies will breach doors and attempt to murder your crew. You can escape this fate by utilizing PD weapons to shoot down enemy pods in flight but beware - enemy ships can do the same to you.
 
@@ -30,7 +30,9 @@ More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs
 
 * **Docking ports:** allow you to temporarily connect ships by using extenders with breathable air, power, heat and chemfuel pipes (if using Rimefeller) up to 3 tiles away and can also connect to each other.
 
-* **New events:** deal with pirates, watch out for debris fields and find abandoned space pods, all with various results and choices.
+* **New events and stroyteller:** deal with pirates, watch out for debris fields and find abandoned space pods, all with various results and choices. Kim Kismet will less likely fire harmful events on pawns who have been with your colony for years, and more likely to test newcomers in the crucible of the Rim.
+
+* **Gremlin xenotype:** Gremlins are engineered starship crew, able to endure vacuum exposure and secrete a cryptosleep cocoon.
 
 * **Performance optimizations:** from faster EVA checks to a completely rebuilt ship caching and combat system - a lot has been done to improve the performance of this mod.
 
