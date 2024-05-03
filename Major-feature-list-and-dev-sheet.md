@@ -2,7 +2,7 @@
 
 More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs.google.com/spreadsheets/d/1XSeMCsOtBsbAOLYFbgYUpxyV4ot8L2pSeWMTwzAUCiM/edit#gid=0). [Ship screenshots (somewhat outdated and spoilery)](https://imgur.com/a/YXXBs9p)
 
-* **Start fresh:** the 1.5 release is not backwards compatible with prior SOS2 releases! SOS2 can be added to existing games. You can also start on a ship or space station with the new scenarios that can be further customized in the menus. The 1.4 release is included in the download as well but is outdated and no longer supported.
+* **Start fresh:** the 1.5 release is **NOT backwards compatible** with prior SOS2 releases! **SOS2 can be added to existing games - deconstruct any ship buildings first!** You can also start on a ship or space station with the new scenarios that can be further customized in the menus. The 1.4 release is included in the download as well but is outdated and no longer supported.
 
 * **Rebuilt ship roster:** every ship in the mod has been redesigned and built from the ground up utilizing new systems and mechanics making for a more interesting and varied experience. New ships have also been added. Many thanks to the ship wrights that helped with this: HG, Oninnaise, UrbanMonkey, VVither_Skeleton, Rage Nova.
 
@@ -10,9 +10,11 @@ More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs
 
 * **Ground defense:** all small ship weapons are now capable of firing on enemy combatants while your ship is landed. Decimate hordes of enemies with the push of a button so long as they are not already too close or your weapons on cooldown. Ship shields will now also block ground projectiles.
 
-* **New boarding system and defense (this can be disabled in options):** shuttles can only reach enemy ships once most of their engines have been disabled. Pods however can be launched at any time and will land in the outer rooms. Once aboard enemies will breach doors and attempt to murder your crew. You can escape this fate by utilizing PD weapons to shoot down enemy pods in flight but beware - enemy ships can do the same to you.
-
 * **Redone heat system:** simplified, with less cheese and far better performance. Radiators have been removed while heatsinks now vent heat through the roof even when shielded. Coolant tanks have been added that offer a much larger heat capacity but without the ability to vent it to space. A new *vent coolant* function is also available from the bridge that sacrifices your maximum capacity for a quick removal of heat.
+
+* **New shuttle system:** SOS2 now requires Vehicle Framework! Shuttles are much easier to use and will have fewer mod conflicts. An upgrade system has been added that lets you customize them to various configurations. Depending on their armaments, shuttles can fly various missions in combat. Set up a fighter screen to intercept torpedoes and boarding parties, or send your bombers to deliver torpedoes past point-defense.
+
+* **New boarding system and defense:** Point-defense no longer just intercepts enemy torpedoes but shuttles as well! Shuttles and pods can now land on enemy bays and will be forced to do so in combat, if room is available. A new map physics option has been added for those who want a more realistic approach to boarding when ships are moving in combat.
 
 * **New ending and planet travel system:** completing the Royalty ending now grants you an imperial destroyer instead of ending the game. Traveling to another planet now ends the game but saves your ship and everything on it to a file that can be loaded by editing a *Load ship* staring scenario and selecting your saved ship. Revisiting old planets is no longer possible. The ship start scenario has also been updated with similar code to ensure better compatibility and easier maintenance/updates in the future.
 
@@ -40,6 +42,6 @@ More details (and spoilers) can be found on the [SOS2EXP dev sheet](https://docs
 
 * **Tons of other minor adjustments, balance changes and bugfixes.**
 
-* **Extendability:** it is now easier to mod in new types of ship buildings or add EVA functionality to other mods. A navy system has also been added so modders can add factions with their own pawns, ships and colors.
+* **Extendability:** it is now easier to mod in new types of ship buildings, shuttles or add EVA functionality to other mods. A navy system has also been added so modders can add factions with their own pawns, ships and colors.
 
 * **Creation kit:** now includes new tools for fleet and blueprint creation as well as improvements to existing ones.
