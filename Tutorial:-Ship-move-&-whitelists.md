@@ -1,4 +1,4 @@
-**When a ship is moving a flag is set that you can use this to prevent despawn or spawn effects from triggering:**
+**When a ship is moving a flag is set that you can use to prevent despawn or spawn effects from triggering:**
 
 `ShipInteriorMod2.MoveShipFlag` 
 
