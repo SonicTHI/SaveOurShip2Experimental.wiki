@@ -12,8 +12,8 @@ With harmony you can easily access these like this:
 ```c#
 if (ModLister.HasActiveModWithName("Save Our Ship 2"))
 {
-  bool moveShipFlag= Traverse.Create(typeof(ShipInteriorMod2)).Field("MoveShipFlag").GetValue<bool>();
+  bool moveShipFlag = Traverse.Create(typeof(ShipInteriorMod2)).Field("MoveShipFlag").GetValue<bool>();
   string[] allowedQuests = Traverse.Create(typeof(ShipInteriorMod2)).Field("allowedQuests").GetValue<string[]>();
-  string[] allowedToObserve= Traverse.Create(typeof(ShipInteriorMod2)).Field("allowedToObserve").GetValue<string[]>();
+  string[] allowedToObserve = Traverse.Create(typeof(ShipInteriorMod2)).Field("allowedToObserve").GetValue<string[]>();
 }
 ```
