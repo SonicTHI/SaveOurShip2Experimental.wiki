@@ -2,7 +2,9 @@ In XML for the player ship `ShipOrbiting` WorldObjectDef is used that has `Map_S
 
 All space maps use `OuterSpaceBiome` BiomeDef.
 
-In code this is cached in `SaveOurShip2.AccessExtensions.IsSpace(this Map map)` used in SOS2 as `map.IsSpace()`.
+***
+
+In code space maps are cached in `SaveOurShip2.AccessExtensions.IsSpace(this Map map)` - used in SOS2 as `map.IsSpace()`.
 
 Ships are stored in `Dictionary<int, SpaceShipCache> ShipsOnMap` in `ShipMapComp : MapComponent`.
 
